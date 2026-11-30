@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Visio des Anges</title><link rel="stylesheet" href="style.css"></head>
+<body><main class="shell">
+<header><h1>✦ Visio des Anges ✦</h1><p>Un salon pour se retrouver</p></header>
+<section id="entry" class="panel"><h2>Entrer dans le salon</h2>
+<label>Pseudo <input id="name" maxlength="24" placeholder="Ton pseudo"></label>
+<label>Mot de passe admin (facultatif) <input id="password" type="password" placeholder="Mot de passe administrateur"></label>
+<button id="join">Rejoindre</button><small>La caméra et le micro seront demandés après ton entrée.</small></section>
+<section id="room" hidden>
+<div class="toolbar"><span id="status">Connecté</span><button id="mic">🎙 Couper le micro</button><button id="cam">📷 Couper la caméra</button><button id="leave" class="danger">Quitter</button></div>
+<div class="layout"><section><div id="videos" class="videos"></div><div class="chat panel"><h3>Participants / administration</h3><div id="members"></div></div></section>
+<aside class="panel"><h3>Salon de discussion</h3><div id="messages" class="messages"></div><form id="chatform"><input id="message" placeholder="Écrire un message…" maxlength="500"><button>Envoyer</button></form></aside></div>
+</section><footer>Visio des Anges · Respect et bienveillance</footer></main>
+<script src="/socket.io/socket.io.js"></script><script src="client.js"></script></body></html>
